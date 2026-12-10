@@ -2,12 +2,8 @@
 
 This repository is for public Windows downloads only. Application source code is maintained separately.
 
-## Download ViskribPC 1.0.0
+## Download or update
 
-- [Windows installer (recommended)](https://github.com/skytiger008/ViskribPC_v2/releases/latest/download/ViskribPC_1.0.0_Windows_x64_Setup.exe)
-- [Portable ZIP](https://github.com/skytiger008/ViskribPC_v2/releases/latest/download/ViskribPC_1.0.0_Windows_x64.zip)
-- [SHA-256 checksums](https://github.com/skytiger008/ViskribPC_v2/releases/latest/download/SHA256SUMS.txt)
-
-[View all releases](https://github.com/skytiger008/ViskribPC_v2/releases).
+Open the [latest release](https://github.com/skytiger008/ViskribPC_v2/releases/latest) and download `ViskribPC_<version>_Windows_x64_Setup.exe` to install or update. The portable ZIP is also available on the release page.
 
 The installer is unsigned; Windows SmartScreen may display a warning.
